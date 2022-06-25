@@ -46,14 +46,14 @@ After the dependency installation process, it's time to apply the desktop using 
 * Using the **CLI**: 
 
 ```bash
-	gtheme desktop apply simple
+gtheme desktop apply simple
 ```
 
 * Using the **TUI**:
 
 Run `gtheme` without arguments, move to *simple* desktop and press `enter`.
 
-> Please, if your are installing your first desktop, you **need to reboot** your computer after applying it.
+> IMPORTANT: Please, if your are installing your first desktop, you **need to reboot** your computer after applying it.
 
 Moreover, keep in mind that you must select the Desktop Environment (in our case is bspwm) in your Display Manager (a.k.a. login screen).
 
@@ -73,5 +73,5 @@ gtheme theme apply {theme}
 
 Run `gtheme` and press `tab` to switch to the *fav-themes/themes view*. Press `right` or `d` to select the right panel and press `enter` to apply a theme.
 
-Some applications **should now restart** and apply the colors of the theme selected. Nevertheless, there are some apps that either do not support *hot color change* 
+Some applications **should now restart** and apply the colors of the selected theme. Nevertheless, there are some apps that either do not support *hot color change* 
 or **need a manual restart**.
