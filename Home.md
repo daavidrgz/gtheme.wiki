@@ -61,7 +61,7 @@ Moreover, keep in mind that you must select the Desktop Environment (in our case
 
 At this point, you should have installed a desktop (otherwise it will presumably not work).
 
-As well as before, there are two diefferent methods to apply a theme:
+As well as before, there are two different methods to apply a theme:
 
 * Using the **CLI**:
 
@@ -73,5 +73,5 @@ gtheme theme apply {theme}
 
 Run `gtheme` and press `tab` to switch to the *fav-themes/themes view*. Press `right` or `d` to select the right panel and press `enter` to apply a theme.
 
-Some applications **should now restart** and apply the colors of the selected theme. Nevertheless, there are some apps that either do not support *hot color change* 
+Some applications **should now restart** and apply the selected theme's colors. Nevertheless, there are some apps that either do not support *hot color change* 
 or **need a manual restart**.
