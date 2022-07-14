@@ -1,5 +1,5 @@
 <div align="center"> <h1><strong>GTHEME</strong></h1> </div>
-
+---
 # Getting Started
 
 ## Folder structure
@@ -72,5 +72,5 @@ gtheme theme apply {theme}
 
 Run `gtheme` and press `tab` to switch to the *fav-themes/themes view*. Press `right` or `d` to select the right panel and press `enter` to apply a theme.
 
-Some applications **should now restart** and apply the selected theme's colors. Nevertheless, there are some apps that either do not support *hot color change* 
+Some applications **should now restart** and apply the selected theme's colors. Nevertheless, there are some apps that either do not support *hot reload color change* 
 or **need a manual restart**.
