@@ -1,5 +1,7 @@
 <div align="center"> <h1><strong>GTHEME</strong></h1> </div>
+
 ---
+
 # Getting Started
 
 ## Folder structure
