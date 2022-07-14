@@ -1,0 +1,52 @@
+## Theme File Specification
+
+```json
+{
+    "name": "idleToes",
+    "extras": {
+        "vscode": [""],
+        "wallpaper": [""]
+    },
+    "colors": {
+        "background": "323232",
+        "foreground": "ffffff",
+        "cursor": "d6d6d6",
+        "selection-background": "5b5b5b",
+        "selection-foreground": "323232",
+
+        "black": "323232",
+        "black-hg": "535353",
+
+        "red": "d25252",
+        "red-hg": "f07070",
+
+        "green": "7fe173",
+        "green-hg": "9dff90",
+
+        "yellow": "ffc66d",
+        "yellow-hg": "ffe48b",
+
+        "blue": "4098ff",
+        "blue-hg": "5eb7f7",
+
+        "magenta": "f57fff",
+        "magenta-hg": "ff9dff",
+
+        "cyan": "bed6ff",
+        "cyan-hg": "dcf4ff",
+
+        "white": "eeeeec",
+        "white-hg": "ffffff"
+    }
+}
+```
+
+### Extras
+Talk about the extension vscode name, intellij, wallpaper path
+The name is passed to a post script, so you can add the extra you want
+
+### Colors
+Hex colors only
+Important to prescind of the '#'
+You can also add custom keys¿, but is not recommended.
+
