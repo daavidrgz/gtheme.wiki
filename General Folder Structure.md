@@ -36,28 +36,7 @@ We can see two files:
 * A `desktop_config.json`, that is a file managed by gtheme and **should not be modified**.
 * A `desktop_info.toml`, which contains a simple description of the desktop.
 
-Furthermore, we can find more folders, the most important are:
-* The `.config` folder. Here are stored all the dotfiles of that desktop, as they were your own ones.
-* A `gtheme` folder that has the following structure:
-
-	```bash
-	❯ tree gtheme -L 2 -a
-	gtheme
-	├── extras
-	│   ├── intellij-idea.sh
-	│   ├── vscode.sh
-	│   └── wallpaper.sh
-	├── patterns
-	│   ├── alacritty.pattern
-	│   ├── bspwm.pattern
-	│   ├── discord.pattern
-	│   ...
-	└── post-scripts
-			├── desktop-exit.sh
-			├── dunst.sh
-  			...
-	```
-	(Explain a little what each element is)
+Furthermore, we can find more folders that are more in depth explained in the [Desktop Specification](github) section.
 
 ### Themes
 In this folder reside all saved color themes.
