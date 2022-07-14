@@ -42,10 +42,13 @@ Example using tal theme:
 
 ## Extras
 Talk about the extension vscode name, intellij, wallpaper path
+
 The name is passed to a post script, so you can add the extra you want
 
 ## Colors
 Hex colors only
+
 Important to prescind of the '#'
+
 You can also add custom keys¿, but is not recommended.
 
