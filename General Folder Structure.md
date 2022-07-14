@@ -54,4 +54,4 @@ themes
 ```
 
 ### Wallpapers
-This folder contains all the wallpapers that some theme use as default. You can add or remove what you want and reorganize it at your own way.
+This folder contains all the wallpapers that some theme use as default. You can add or remove what you want and reorganize them aa you want.
