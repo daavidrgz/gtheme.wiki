@@ -1,6 +1,4 @@
-## Pattern File Specification
-
-### File structure
+# File structure
 Example using the alacritty config file:
 ```yml
 <[output-file]>=~/.config/alacritty/alacritty.yml
@@ -40,7 +38,7 @@ Optional propertyes.
 Syntax: `<[some-property|default-value]>`
 Talk about them.
 
-### Modules and submodules
+# Modules and submodules
 If you have a program that is composed of several config files, you also need several pattern files.
 To manage this situation, we got the pattern modules.
 
