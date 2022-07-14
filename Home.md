@@ -1,6 +1,4 @@
-<div align="center"> <h1><strong>GTHEME</strong></h1> </div>
-
-## General usage
+# General usage
 You can interact with gtheme via two different approaches:
 * **Command Line Interface (CLI)**
 
@@ -20,18 +18,18 @@ You can interact with gtheme via two different approaches:
 	* In order to see Text UI help and all included functionalities, press `h`.
 	* To navigate between **desktops/patterns view** to **fav-themes/themes view**, press `tab`.
 
-## Applying your first desktop
+# Applying your first desktop
 > IMPORTANT: Through this process, you will end up overwriting your current configuration files under `~/.config` with the desktop specific ones.
 >
 > Please, backup your files before continuing.
 
-### Desktop resources
+## Desktop resources
 To see information about all available desktops and **detailed installation instructions** go to [Gtheme-Desktops →](https://github.com/daavidrgz/gtheme-desktops).
 
 In this example, we are going to install the [Simple desktop→](https://github.com/daavidrgz/gtheme-desktops/tree/main/simple).
 In that link you can find all desktop dependencies and a *copy and paste* experience for those who are using **Arch Linux**.
 
-### Apply the desktop
+## Apply the desktop
 
 After the dependency installation process, it's time to apply the desktop using gtheme. There are two approaches:
 
@@ -49,7 +47,7 @@ Run `gtheme` without arguments, move to *simple* desktop and press `enter`.
 
 Moreover, keep in mind that you must select the Desktop Environment (in our case is bspwm) in your Display Manager (a.k.a. login screen).
 
-## Applying your first theme
+# Applying your first theme
 
 At this point, you should have installed a desktop (otherwise it will presumably not work).
 
