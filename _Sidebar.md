@@ -1,16 +1,16 @@
 # Overview
 ### [Getting started](Getting-started)
 
-[General Usage](General-usage)
+[General usage](General-usage)
 
-[General Folder Structure](General-folder-structure)
+[General folder structure](General-folder-structure)
 
 # Files Specifications
-[Desktop Specification](Desktop-specification)
+[Desktop specification](Desktop-specification)
 
-[Theme Specification](Theme-specification)
+[Theme specification](Theme-specification)
 
-[Pattern Specification](Pattern-specification)
+[Pattern specification](Pattern-specification)
 
 # Other
 [Autocompletions](Autocompletions)
