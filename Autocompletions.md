@@ -1,6 +1,4 @@
-# Shell autocompletions
-
-As an (ugly) patch, in order to make the autocompletions update every time that a desktop or 
+As an (ugly) patch, in order to make the autocompletions update every time a desktop or 
 a theme is added/removed, we constantly are regenerating them. This causes that we must have write access in the
 directory where we are saving those autocompletion scripts. Thus, we need to add some instructions in
 your shell config file.
