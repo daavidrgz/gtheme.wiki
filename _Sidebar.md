@@ -1,5 +1,5 @@
 # Overview
-### [Getting started](getting_started)
+### [Getting started](getting-started)
 
 [General Usage](general-usage)
 
