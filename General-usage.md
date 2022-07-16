@@ -1,4 +1,3 @@
-# General usage
 You can interact with gtheme via two different approaches:
 * **Command Line Interface (CLI)**
 
