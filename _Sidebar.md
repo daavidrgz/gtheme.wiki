@@ -1,12 +1,12 @@
 # Overview
- [General Folder Structure](General Folder Structure)
+ [General Folder Structure](general-folder-structure)
 
 # Files Specifications
- [Desktop Specification](Desktop Specification)
+ [Desktop Specification](desktop-specification)
 
- [Theme Specification](Theme Specification)
+ [Theme Specification](theme-specification)
 
- [Pattern Specification](Pattern Specification)
+ [Pattern Specification](pattern-specification)
 
 # Other
  [Autocompletions](Autocompletions)
