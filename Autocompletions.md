@@ -32,5 +32,5 @@ If you are using [bash](https://www.gnu.org/software/bash/), you only need to ad
 ```
 
 ## Fish
-If you are using [fish](https://github.com/fish-shell/fish-shell), it includes an user level write access directory
+If you are using [fish](https://github.com/fish-shell/fish-shell), it already includes an user level write access directory
 to store the completion scripts, so you don't need to do anything.
