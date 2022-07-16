@@ -24,7 +24,7 @@ colors:
 ```
 
 All properties are accessed with the pattern `<[some-property]>`. Those propertis will be replaced with the value
-of the applied theme.
+of the applied theme OR the user_settings file!!.
 
 Mandatory property `output-file`!! That line will be removed in the generated file.
 

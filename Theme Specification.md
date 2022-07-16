@@ -1,43 +1,34 @@
-Example using tal theme:
-```json
-{
-    "name": "idleToes",
-    "extras": {
-        "vscode": [""],
-        "wallpaper": [""]
-    },
-    "colors": {
-        "background": "323232",
-        "foreground": "ffffff",
-        "cursor": "d6d6d6",
-        "selection-background": "5b5b5b",
-        "selection-foreground": "323232",
+Example using [Nord](https://github.com/daavidrgz/gtheme-themes/blob/main/themes/Nord.toml) theme:
+```toml
+name = 'Nord'
 
-        "black": "323232",
-        "black-hg": "535353",
+[extras]
+intellij-idea = ['Nord']
+vscode = ['Nord']
+wallpaper = ['~/.config/gtheme/wallpapers/Nord/caravan.png']
 
-        "red": "d25252",
-        "red-hg": "f07070",
-
-        "green": "7fe173",
-        "green-hg": "9dff90",
-
-        "yellow": "ffc66d",
-        "yellow-hg": "ffe48b",
-
-        "blue": "4098ff",
-        "blue-hg": "5eb7f7",
-
-        "magenta": "f57fff",
-        "magenta-hg": "ff9dff",
-
-        "cyan": "bed6ff",
-        "cyan-hg": "dcf4ff",
-
-        "white": "eeeeec",
-        "white-hg": "ffffff"
-    }
-}
+[colors]
+background = '2e3440'
+black = '3b4252'
+black-hg = '4c566a'
+blue = '81a1c1'
+blue-hg = '81a1c1'
+cursor = 'd8dee9'
+cyan = '88c0d0'
+cyan-hg = '8fbcbb'
+foreground = 'd8dee9'
+green = 'a3be8c'
+green-hg = 'a3be8c'
+magenta = 'b48ead'
+magenta-hg = 'b48ead'
+red = 'bf616a'
+red-hg = 'bf616a'
+selection-background = 'e5e8f0'
+selection-foreground = '2e3440'
+white = 'e5e8f0'
+white-hg = 'eceff4'
+yellow = 'ebcb8b'
+yellow-hg = 'ebcb8b'
 ```
 
 ## Extras
@@ -50,5 +41,5 @@ Hex colors only
 
 Important to prescind of the '#'
 
-You can also add custom keys¿, but is not recommended.
+You can also add custom colors¿, but is not recommended.
 
