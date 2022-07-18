@@ -25,7 +25,7 @@ If you are using [bash](https://www.gnu.org/software/bash/), you only need to ad
 `.bashrc`:
 
 ```bash
-[ -r /home/david/.gtheme/completions/gtheme.bash ] && source /home/david/.gtheme/completions/gtheme.bash
+[ -r /home/{your-user}/.gtheme/completions/gtheme.bash ] && source /home/{your-user}/.gtheme/completions/gtheme.bash
 ```
 
 ## Fish
